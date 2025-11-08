@@ -1,6 +1,6 @@
 # TermiChess ♟️
 
-A terminal-based chess application written in Go, featuring a beautiful TUI interface and Stockfish engine integration.
+A terminal-based chess application written in Go, featuring a simple TUI interface and Stockfish engine integration.
 
 ## Features
 
@@ -95,30 +95,25 @@ The game automatically saves your settings to:
 - **Advanced**: 1800-2400
 - **Expert**: 2400+
 
+## Screenshots
+
+### Game
+<img width="856" height="1049" alt="image" src="https://github.com/user-attachments/assets/6d607277-b9d0-44d5-9f91-dc57488cbefd" />
+
+### ELO setting
+<img width="857" height="471" alt="image" src="https://github.com/user-attachments/assets/b8008d27-4b91-4ec4-97c6-67d3be981993" />
+
+### Ongoing games
+<img width="857" height="502" alt="image" src="https://github.com/user-attachments/assets/1c8f9996-e173-4fc5-a404-3a3ab404fae6" />
+<img width="857" height="204" alt="image" src="https://github.com/user-attachments/assets/fa9236f1-1606-45d7-b871-d422564d47e7" />
+
+
+### Events
+<img width="858" height="216" alt="image" src="https://github.com/user-attachments/assets/5054f451-fe1d-4c2c-a139-1b468cc8f473" />
+
+
+
 ## Development
-
-### Project Structure
-
-```
-termichess/
-├── cmd/
-│   └── termichess/
-│       └── main.go
-├── internal/
-│   ├── app/
-│   │   ├── app.go
-│   │   ├── structs.go
-│   │   ├── pages.go
-│   │   ├── board.go
-│   │   ├── game.go
-│   │   ├── stockfish.go
-│   │   └── help.go
-│   └── config/
-│       └── config.go
-├── go.mod
-├── go.sum
-└── README.md
-```
 
 ### Dependencies
 
